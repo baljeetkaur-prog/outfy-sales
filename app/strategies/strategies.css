@@ -1,0 +1,421 @@
+
+.strategies-page {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.strategies-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.strategies-header h1 {
+  font-size: 29px;
+  font-weight: 600;
+  color: #292820;
+}
+
+.page-eyebrow {
+  color: #a88a54;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.page-description {
+  color: #969188;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.refresh-strategies-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 7px;
+  padding: 11px 16px;
+  color: #77613c;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.refresh-strategies-btn:hover {
+  background: #f8f4ec;
+}
+
+.refresh-strategies-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Welcome */
+
+.strategy-welcome {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  background: #eee8dc;
+  border: 1px solid #e8dfce;
+  border-radius: 11px;
+  padding: 25px;
+  margin-bottom: 28px;
+}
+
+.strategy-welcome-icon {
+  width: 48px;
+  height: 48px;
+  background: #ffffff;
+  border-radius: 10px;
+  color: #a6813e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.strategy-welcome h2 {
+  color: #383329;
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.strategy-welcome p {
+  color: #81796b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Overview */
+
+.strategy-overview {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.strategy-overview-card {
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 9px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.strategy-overview-card p {
+  color: #88847b;
+  font-size: 12px;
+  margin-bottom: 13px;
+}
+
+.strategy-overview-card h3 {
+  color: #353329;
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.strategy-overview-card span {
+  color: #aaa59a;
+  font-size: 10px;
+}
+
+/* Suggestions heading */
+
+.strategies-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.strategies-section-heading h3 {
+  color: #353329;
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.strategies-section-heading p {
+  color: #99958c;
+  font-size: 12px;
+}
+
+.strategies-section-heading > span {
+  color: #917342;
+  background: #f5f0e6;
+  padding: 7px 11px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Strategy cards */
+
+.strategies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.strategy-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.strategy-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.strategy-sales {
+  background: #eef3eb;
+  color: #668b69;
+}
+
+.strategy-stock {
+  background: #f5f0e6;
+  color: #a6813e;
+}
+
+.strategy-expenses {
+  background: #f9efed;
+  color: #b7796c;
+}
+
+.strategy-marketing {
+  background: #efedf5;
+  color: #8275a4;
+}
+
+.strategy-general {
+  background: #f5f0e6;
+  color: #a6813e;
+}
+
+.strategy-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.strategy-number {
+  color: #a88a54;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.strategy-content h4 {
+  color: #353329;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 7px 0 8px;
+}
+
+.strategy-content > p {
+  color: #817d74;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.strategy-action {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #faf8f4;
+  border-left: 3px solid #c5a059;
+  border-radius: 4px;
+  padding: 11px 13px;
+  margin-top: 13px;
+}
+
+.strategy-action strong {
+  color: #76613e;
+  font-size: 11px;
+}
+
+.strategy-action span {
+  color: #77736a;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Disclaimer */
+
+.strategy-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #99958c;
+  margin-top: 22px;
+  padding: 14px 2px;
+}
+
+.strategy-disclaimer svg {
+  flex-shrink: 0;
+  color: #a88a54;
+}
+
+.strategy-disclaimer p {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Loading and error */
+
+.strategies-empty {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #99958c;
+  font-size: 13px;
+}
+
+.strategies-error {
+  background: #fff5f3;
+  border: 1px solid #f0d8d3;
+  border-radius: 9px;
+  padding: 20px;
+  color: #b65e54;
+  font-size: 13px;
+}
+
+.strategies-error button {
+  margin-top: 13px;
+  background: #a98a52;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 15px;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+  .strategy-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .strategies-header {
+    align-items: flex-start;
+  }
+
+  .strategies-header h1 {
+    font-size: 25px;
+  }
+
+  .refresh-strategies-btn {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .strategy-welcome {
+    align-items: flex-start;
+    padding: 19px 16px;
+    gap: 12px;
+  }
+
+  .strategy-welcome-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .strategy-welcome h2 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .strategy-welcome p {
+    font-size: 11px;
+  }
+
+  .strategy-overview {
+    gap: 11px;
+    margin-bottom: 28px;
+  }
+
+  .strategy-overview-card {
+    padding: 15px 12px;
+  }
+
+  .strategy-overview-card p {
+    font-size: 10px;
+  }
+
+  .strategy-overview-card h3 {
+    font-size: 17px;
+  }
+
+  .strategy-overview-card span {
+    font-size: 9px;
+  }
+
+  .strategies-section-heading h3 {
+    font-size: 16px;
+  }
+
+  .strategies-section-heading p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .strategy-card {
+    padding: 17px 14px;
+    gap: 12px;
+  }
+
+  .strategy-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .strategy-content h4 {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .strategy-content > p {
+    font-size: 11px;
+  }
+
+  .strategy-action {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .strategy-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .strategies-header {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,385 @@
+
+.sales-page {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.sales-header {
+  margin-bottom: 28px;
+}
+
+.page-eyebrow {
+  color: #a88a54;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.sales-header h1 {
+  font-size: 29px;
+  font-weight: 600;
+  color: #292820;
+}
+
+.page-description {
+  color: #969188;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+/* Summary cards */
+
+.sales-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin-bottom: 30px;
+}
+
+.sales-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.summary-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 9px;
+  background: #f5f0e6;
+  color: #a6813e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sales-summary-card p {
+  color: #88847b;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.sales-summary-card h2 {
+  color: #353329;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Common sections */
+
+.sales-form-section,
+.sales-history-section {
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  margin-bottom: 23px;
+}
+
+.section-title h3 {
+  font-size: 17px;
+  color: #353329;
+  margin-bottom: 6px;
+}
+
+.section-title p {
+  font-size: 12px;
+  color: #99958c;
+}
+
+/* Form */
+
+.sales-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5f5b52;
+}
+
+.form-group input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #e9e5dc;
+  border-radius: 7px;
+  padding: 0 13px;
+  background: #fff;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: #353329;
+}
+
+.form-group input:focus {
+  border-color: #c5a059;
+}
+
+.form-group input::placeholder {
+  color: #b5b0a7;
+}
+
+.sales-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.sales-form-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #a98a52;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 21px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sales-form-actions button:hover {
+  background: #927443;
+}
+
+.sales-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sales-error {
+  color: #c44b4b;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* Sales history */
+
+.sales-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.sales-table th {
+  background: #faf8f4;
+  color: #88847b;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 15px;
+  white-space: nowrap;
+}
+
+.sales-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #f0ede7;
+  color: #625f56;
+  font-size: 12px;
+}
+
+.sales-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.sales-table .sale-amount {
+  color: #9b783d;
+  font-weight: 600;
+}
+
+.delete-sale-btn {
+  background: #fff5f3;
+  border: none;
+  color: #c16c61;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-sale-btn:hover {
+  background: #fbe6e2;
+}
+
+.sales-empty {
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #aaa59a;
+  font-size: 13px;
+  text-align: center;
+}
+
+.sales-empty h4 {
+  color: #625f56;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sales-empty p {
+  font-size: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .sales-summary {
+    gap: 12px;
+  }
+
+  .sales-summary-card {
+    padding: 17px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .sales-header h1 {
+    font-size: 25px;
+  }
+
+  .sales-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .sales-summary-card {
+    padding: 15px 12px;
+    gap: 10px;
+  }
+
+  .summary-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .sales-summary-card p {
+    font-size: 10px;
+  }
+
+  .sales-summary-card h2 {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+  }
+
+  .sales-form-section,
+  .sales-history-section {
+    padding: 19px 15px;
+    margin-bottom: 18px;
+  }
+
+  .sales-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .sales-form-actions {
+    margin-top: 19px;
+  }
+
+  .sales-form-actions button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  /* Convert table rows into mobile cards */
+
+  .sales-table-wrapper {
+    overflow: visible;
+  }
+
+  .sales-table,
+  .sales-table tbody,
+  .sales-table tr,
+  .sales-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .sales-table thead {
+    display: none;
+  }
+
+  .sales-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sales-table tr {
+    border: 1px solid #eeeae2;
+    border-radius: 8px;
+    padding: 8px 13px;
+    background: #fff;
+  }
+
+  .sales-table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 11px 0;
+    border-bottom: 1px solid #f2efe9;
+    font-size: 12px;
+    text-align: right;
+  }
+
+  .sales-table td:last-child {
+    border-bottom: none;
+  }
+
+  .sales-table td::before {
+    content: attr(data-label);
+    color: #99958c;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+    flex-shrink: 0;
+  }
+
+  .sales-table td.sale-amount {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .sales-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sales-summary-card {
+    padding: 17px;
+  }
+}
